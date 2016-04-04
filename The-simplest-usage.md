@@ -20,4 +20,5 @@
 
     ````
 3. Make sure you have at least 5 gallery items to provide best user experience.
+4. Initiate gallery script with following snippet `$('.mg-body').mgGallery()`.
 
