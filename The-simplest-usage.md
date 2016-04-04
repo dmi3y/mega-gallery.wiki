@@ -1,6 +1,5 @@
-1. Drop jQuery and `gallery.js` script to the page.
-2. Follow the markup sample (as v2.0.0. Note: it is subject to change for the future versions):
-
+* Drop jQuery and `gallery.js` script to the page.
+* Follow the markup sample (as v2.0.0). Note: it is subject to change for the future versions:
 ````html
 		<div class="mg-body">
 			<span data-navigation="left" class="mg-navigate-right"></span>
@@ -20,6 +19,5 @@
 		</div>
 
 ````
-
-3. Make sure you have at least 5 gallery items to provide best user experience.
+* Make sure you have at least 5 gallery items to provide best user experience.
 
