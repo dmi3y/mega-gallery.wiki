@@ -1,4 +1,4 @@
-1. Drop jQuery and `gallery.js` script to the page.
+1. Drop jQuery and `build/index.js` script to the page all together with `build/index.css`.
 2. Follow the markup sample (as v2.0.0). Note: it is subject to change for the future versions:
     ````html
 		<div class="mg-body">
