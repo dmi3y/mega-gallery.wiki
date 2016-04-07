@@ -26,3 +26,4 @@
         $('.mg-body').mgGallery()
     ````
 
+[Example](http://codepen.io/dmi3y/full/mPBZoL/) on Codepen.
