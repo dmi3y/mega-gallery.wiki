@@ -2,8 +2,8 @@
 2. Follow the markup sample (as v2.0.0). Note: it is subject to change for the future versions:
     ````html
 		<div class="mg-body">
-			<span data-navigation="left" class="mg-navigate-right"></span>
-			<span data-navigation="right" class="mg-navigate-left"></span>
+			<span data-navigation="right" class="mg-navigate-right"></span>
+			<span data-navigation="left" class="mg-navigate-left"></span>
 			<ul class="mg-inner">
 				<li class="mg-item">
 				    <div class="mg-item-teaser">
